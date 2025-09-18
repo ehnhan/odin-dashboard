@@ -4,8 +4,9 @@
 }
 
 .container {
+    height: 100vh;
     display: grid;
-    grid-template-columns: 1fr 4fr;
+    grid-template-columns: 200px 4fr;
     grid-template-rows: 1fr 5fr;
 }
 
@@ -14,10 +15,32 @@
     grid-column: 1 / 2;
 
     display: grid;
-    grid-template-rows: 1fr 2fr 2fr;
+    grid-template-rows: 100px 250px 150px;
     gap: 15px;
 
     background-color: rgb(151, 151, 226);
+}
+
+.dash-sect img, .search-area img, .card img {
+    width: 20px;
+}
+
+.dash-sect div a {
+    display: flex;
+    gap: 15px;
+    padding-left: 15px;
+    padding-bottom: 15px;
+}
+
+.dash-logo a {
+    display: flex;
+    align-items: center;
+    padding-left: 5px;
+    padding-top: 15px;
+}
+
+h1 {
+    font-size: 20px;
 }
 
 .header {
@@ -31,7 +54,7 @@
     grid-template-columns: 3fr 1fr;
     grid-template-rows: 1fr 1fr;
 
-    background-color: rgb(168, 168, 173);
+    background-color: rgb(224, 233, 233);
 
 }
 
@@ -40,10 +63,16 @@
     grid-column: 1 / 2;
 }
 
-img {
-    width: 20px;
-}
+
 
 .logo {
     width: 50px;
+}
+
+a {
+    text-decoration: none; 
+}
+
+.sidebar a {
+    color: white;
 }
